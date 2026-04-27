@@ -1,0 +1,227 @@
+{
+  "info": {
+    "name": "Sri Lanka Tuk-Tuk Tracking API",
+    "description": "Complete collection for the Tuk-Tuk Tracking API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "auth": {
+    "type": "bearer",
+    "bearer": [{ "key": "token", "value": "{{accessToken}}", "type": "string" }]
+  },
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": { "type": "text/javascript", "exec": [""] }
+    }
+  ],
+  "variable": [
+    { "key": "baseUrl", "value": "http://localhost:3000" },
+    { "key": "accessToken", "value": "" },
+    { "key": "refreshToken", "value": "" },
+    { "key": "deviceSerial", "value": "GPS-000001" },
+    { "key": "deviceKey", "value": "" }
+  ],
+  "item": [
+    {
+      "name": "System",
+      "item": [
+        {
+          "name": "Health Check",
+          "request": { "method": "GET", "url": "{{baseUrl}}/health" }
+        },
+        {
+          "name": "API Info",
+          "request": { "method": "GET", "url": "{{baseUrl}}/" }
+        }
+      ]
+    },
+    {
+      "name": "Authentication",
+      "item": [
+        {
+          "name": "Login",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "if (pm.response.code === 200) {",
+                  "  const data = pm.response.json().data;",
+                  "  pm.collectionVariables.set('accessToken', data.accessToken);",
+                  "  pm.collectionVariables.set('refreshToken', data.refreshToken);",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"admin@police.lk\",\n  \"password\": \"Admin@123456\"\n}"
+            },
+            "url": "{{baseUrl}}/api/v1/auth/login"
+          }
+        },
+        {
+          "name": "Get Me",
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/v1/auth/me" }
+        },
+        {
+          "name": "Refresh Token",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"refreshToken\": \"{{refreshToken}}\"\n}"
+            },
+            "url": "{{baseUrl}}/api/v1/auth/refresh"
+          }
+        },
+        {
+          "name": "Logout",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"refreshToken\": \"{{refreshToken}}\"\n}"
+            },
+            "url": "{{baseUrl}}/api/v1/auth/logout"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Master Data",
+      "item": [
+        { "name": "List Provinces", "request": { "method": "GET", "url": "{{baseUrl}}/api/v1/provinces" } },
+        { "name": "List Districts", "request": { "method": "GET", "url": "{{baseUrl}}/api/v1/districts?provinceId=1" } },
+        { "name": "List Stations", "request": { "method": "GET", "url": "{{baseUrl}}/api/v1/stations?districtId=1" } }
+      ]
+    },
+    {
+      "name": "Tuk-Tuks",
+      "item": [
+        {
+          "name": "List Tuk-Tuks (paginated)",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v1/tuktuks?page=1&limit=20&status=ACTIVE"
+          }
+        },
+        {
+          "name": "Get Tuk-Tuk by ID",
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/v1/tuktuks/1" }
+        },
+        {
+          "name": "Get Tuk-Tuk (Conditional GET with ETag)",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "If-None-Match", "value": "\"abc123\"" }],
+            "url": "{{baseUrl}}/api/v1/tuktuks/1"
+          }
+        },
+        {
+          "name": "Create Tuk-Tuk",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"registrationNumber\": \"WP TEST-9999\",\n  \"chassisNumber\": \"CHTEST9999\",\n  \"ownerName\": \"Test Owner\",\n  \"ownerNic\": \"199012345678V\",\n  \"provinceId\": 1,\n  \"districtId\": 1\n}"
+            },
+            "url": "{{baseUrl}}/api/v1/tuktuks"
+          }
+        },
+        {
+          "name": "Live Locations",
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/v1/tuktuks/live?staleMinutes=60" }
+        },
+        {
+          "name": "Tuk-Tuk History",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/tuktuks/1/history?from=2024-01-01T00:00:00Z&to=2024-12-31T23:59:59Z&page=1&limit=100",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "v1", "tuktuks", "1", "history"],
+              "query": [
+                { "key": "from", "value": "2024-01-01T00:00:00Z" },
+                { "key": "to", "value": "2024-12-31T23:59:59Z" },
+                { "key": "page", "value": "1" },
+                { "key": "limit", "value": "100" }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Update Tuk-Tuk",
+          "request": {
+            "method": "PUT",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"status\": \"SUSPENDED\"\n}" },
+            "url": "{{baseUrl}}/api/v1/tuktuks/1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Devices",
+      "item": [
+        {
+          "name": "Register Device",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"deviceSerial\": \"GPS-TEST-001\",\n  \"imei\": \"351234567890123\",\n  \"manufacturer\": \"Teltonika\",\n  \"tukTukId\": 1\n}"
+            },
+            "url": "{{baseUrl}}/api/v1/devices"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Location Pings (Device Auth)",
+      "auth": { "type": "noauth" },
+      "item": [
+        {
+          "name": "Submit Single Ping",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "X-Device-Serial", "value": "{{deviceSerial}}" },
+              { "key": "X-Device-Key", "value": "{{deviceKey}}" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"latitude\": 6.9271,\n  \"longitude\": 79.8612,\n  \"speed\": 32.5,\n  \"heading\": 45,\n  \"accuracy\": 5,\n  \"recordedAt\": \"2024-12-01T10:30:00Z\"\n}"
+            },
+            "url": "{{baseUrl}}/api/v1/pings"
+          }
+        },
+        {
+          "name": "Submit Batch Pings",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "X-Device-Serial", "value": "{{deviceSerial}}" },
+              { "key": "X-Device-Key", "value": "{{deviceKey}}" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"pings\": [\n    {\n      \"latitude\": 6.9271,\n      \"longitude\": 79.8612,\n      \"speed\": 30,\n      \"heading\": 45,\n      \"recordedAt\": \"2024-12-01T10:30:00Z\"\n    },\n    {\n      \"latitude\": 6.9281,\n      \"longitude\": 79.8622,\n      \"speed\": 35,\n      \"heading\": 50,\n      \"recordedAt\": \"2024-12-01T10:31:00Z\"\n    }\n  ]\n}"
+            },
+            "url": "{{baseUrl}}/api/v1/pings/batch"
+          }
+        }
+      ]
+    }
+  ]
+}

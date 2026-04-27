@@ -1,0 +1,1202 @@
+[
+  {
+    "deviceId": 1,
+    "deviceSerial": "GPS-000001",
+    "apiKey": "d75267e24986b82772d478324b36c34948ec51e833cd4f9818408c026385529f",
+    "tuktukReg": "NP BCE-0001"
+  },
+  {
+    "deviceId": 2,
+    "deviceSerial": "GPS-000002",
+    "apiKey": "9f93b6e790f95cda5ea99da68db15f353603e9f4a1ebe2236a4ecd7722e75ed0",
+    "tuktukReg": "EP CAK-0002"
+  },
+  {
+    "deviceId": 3,
+    "deviceSerial": "GPS-000003",
+    "apiKey": "555b303249c15ad35ac6eae8beac67c7a1e58a5fd67ed7211fe878f28c733016",
+    "tuktukReg": "WP BCF-0003"
+  },
+  {
+    "deviceId": 4,
+    "deviceSerial": "GPS-000004",
+    "apiKey": "2a789a57d6cda46003b80e0d34c7750b566bf214e992f18aa7b1d695e3f8c02f",
+    "tuktukReg": "SG BCF-0004"
+  },
+  {
+    "deviceId": 5,
+    "deviceSerial": "GPS-000005",
+    "apiKey": "6dc4f1c62635b69ef2060dcd6f5c88409b2358bde373634aa1e19dc182e7b88b",
+    "tuktukReg": "EP CAK-0005"
+  },
+  {
+    "deviceId": 6,
+    "deviceSerial": "GPS-000006",
+    "apiKey": "0cbadd9f867fd71f7957a382e51e9fad39302de03967a8415983e0ab17bb2f19",
+    "tuktukReg": "EP CAJ-0006"
+  },
+  {
+    "deviceId": 7,
+    "deviceSerial": "GPS-000007",
+    "apiKey": "66878228330e327fd673d7e63754c1993ad1e6f29d8e2edba1762d5f4b2c92cb",
+    "tuktukReg": "CP CAK-0007"
+  },
+  {
+    "deviceId": 8,
+    "deviceSerial": "GPS-000008",
+    "apiKey": "e2864dc1a52f0fe6b2a53f5d7c77e08372b7c0dfba803368778f1e39dcd165d3",
+    "tuktukReg": "SG BCD-0008"
+  },
+  {
+    "deviceId": 9,
+    "deviceSerial": "GPS-000009",
+    "apiKey": "fa85ccac376684a825b74902a82700f0f141af8bc4ffae1662ac9b23459e77b2",
+    "tuktukReg": "NP CAJ-0009"
+  },
+  {
+    "deviceId": 10,
+    "deviceSerial": "GPS-000010",
+    "apiKey": "cc0660fd4782fab53316ea5fb4fda6a841ad99cfb27c5cb70668096b39e52cc4",
+    "tuktukReg": "NW CAB-0010"
+  },
+  {
+    "deviceId": 11,
+    "deviceSerial": "GPS-000011",
+    "apiKey": "762cbc41a0d46a0490c5030cdc4dd822ca672d164d089f0ec419740a6d25df70",
+    "tuktukReg": "NW CAH-0011"
+  },
+  {
+    "deviceId": 12,
+    "deviceSerial": "GPS-000012",
+    "apiKey": "447f337c245b3702a9fce055029a58a3ef2151a04d361186aff0e41a54863061",
+    "tuktukReg": "NP BCF-0012"
+  },
+  {
+    "deviceId": 13,
+    "deviceSerial": "GPS-000013",
+    "apiKey": "8559e7686ec9955ae8ff8c1f6f2a0cbcff22f02fe4078900518db6f60a170710",
+    "tuktukReg": "WP CAH-0013"
+  },
+  {
+    "deviceId": 14,
+    "deviceSerial": "GPS-000014",
+    "apiKey": "920f143bce0b3e24d2d91a3432fb35677ea2238e40d1859636a242b318eb87f8",
+    "tuktukReg": "CP CAK-0014"
+  },
+  {
+    "deviceId": 15,
+    "deviceSerial": "GPS-000015",
+    "apiKey": "e0335da2948d21b34983c15e391326f55611d71d08c82ee22a2e4e18ca913ddc",
+    "tuktukReg": "UV CAK-0015"
+  },
+  {
+    "deviceId": 16,
+    "deviceSerial": "GPS-000016",
+    "apiKey": "bc725e681e8c2a35bee63124e445e33e146cdb38ce4c80b5bacf7c5222a9fadd",
+    "tuktukReg": "NW CAK-0016"
+  },
+  {
+    "deviceId": 17,
+    "deviceSerial": "GPS-000017",
+    "apiKey": "ab42281bbfca54cc95b176b728449c06d6e73c470a1849cad876a3f8c0a093e2",
+    "tuktukReg": "EP CAB-0017"
+  },
+  {
+    "deviceId": 18,
+    "deviceSerial": "GPS-000018",
+    "apiKey": "7f1605dd0c0b55d4613b6a542eeccedfc44b1260833db55120d013340efc6594",
+    "tuktukReg": "SP CAJ-0018"
+  },
+  {
+    "deviceId": 19,
+    "deviceSerial": "GPS-000019",
+    "apiKey": "149e65c324037f2db8fe2b7fe617a4b537a29be9496786cdbcbef80996a15341",
+    "tuktukReg": "NP CAA-0019"
+  },
+  {
+    "deviceId": 20,
+    "deviceSerial": "GPS-000020",
+    "apiKey": "37aa2ad9a451a812f24946c441cf99e0f02132596f02b12970a4d9b9e32c019d",
+    "tuktukReg": "NP CAJ-0020"
+  },
+  {
+    "deviceId": 21,
+    "deviceSerial": "GPS-000021",
+    "apiKey": "422f0fe4b84713ab124555e842a4bcd986fc7e58dafa2e2031ebd11f99ab23c5",
+    "tuktukReg": "NP CAK-0021"
+  },
+  {
+    "deviceId": 22,
+    "deviceSerial": "GPS-000022",
+    "apiKey": "f19148500aa73d61e9d484486c33ddc92432ca53b9c34d75da136622002ad436",
+    "tuktukReg": "SG BCE-0022"
+  },
+  {
+    "deviceId": 23,
+    "deviceSerial": "GPS-000023",
+    "apiKey": "72e8433c1099ffa5cee028ab8fad93e4d7ddaeb82f9e641fc10e820d10747e33",
+    "tuktukReg": "NW BCD-0023"
+  },
+  {
+    "deviceId": 24,
+    "deviceSerial": "GPS-000024",
+    "apiKey": "4957c11eccbf4b6f4826da1b96bb4a6590db86468137c623f71d09867280ec5f",
+    "tuktukReg": "WP CAB-0024"
+  },
+  {
+    "deviceId": 25,
+    "deviceSerial": "GPS-000025",
+    "apiKey": "1c8fc7f3830443adfb6c77a532a48904ae96ed55873a5fc9a3a4bdd08ed4dd37",
+    "tuktukReg": "UV CAB-0025"
+  },
+  {
+    "deviceId": 26,
+    "deviceSerial": "GPS-000026",
+    "apiKey": "af0586985ddce929693f38b1cd61dce975c1d9c60ccc4df2fc8eaece10c0c45e",
+    "tuktukReg": "WP CAH-0026"
+  },
+  {
+    "deviceId": 27,
+    "deviceSerial": "GPS-000027",
+    "apiKey": "086715ae917cee63338b5c812be4af0b7dfd5f378d477b4fc80f1f05ea1cfcd8",
+    "tuktukReg": "SP BCF-0027"
+  },
+  {
+    "deviceId": 28,
+    "deviceSerial": "GPS-000028",
+    "apiKey": "bceaef54ddf4fa9073524dcfaef0c3e01135ad781cf250167d372a4f854994f6",
+    "tuktukReg": "SG CAB-0028"
+  },
+  {
+    "deviceId": 29,
+    "deviceSerial": "GPS-000029",
+    "apiKey": "7ca41880b887e673fd827af0c32fe8b2fbd40489b1d42d33aea619b5394b05eb",
+    "tuktukReg": "NC BCE-0029"
+  },
+  {
+    "deviceId": 30,
+    "deviceSerial": "GPS-000030",
+    "apiKey": "05401dddaca76b2bbe15dc30bd0935cf885b659f362a6b9ac0fc04db8e277457",
+    "tuktukReg": "WP BCF-0030"
+  },
+  {
+    "deviceId": 31,
+    "deviceSerial": "GPS-000031",
+    "apiKey": "cdc8cf2c9611f244caf886a1451738aae545a192e9a46515ff9f7a3b34ea7fc7",
+    "tuktukReg": "NW CAJ-0031"
+  },
+  {
+    "deviceId": 32,
+    "deviceSerial": "GPS-000032",
+    "apiKey": "298af073ea35e8d1f53506d9bbf225eeb21ff22ccd9a55114dbe22f8a13e5bde",
+    "tuktukReg": "NP CAJ-0032"
+  },
+  {
+    "deviceId": 33,
+    "deviceSerial": "GPS-000033",
+    "apiKey": "70baae5f65666daf602670a5b853c8f7c677f5539973cc6f838988536cd3e603",
+    "tuktukReg": "WP CAB-0033"
+  },
+  {
+    "deviceId": 34,
+    "deviceSerial": "GPS-000034",
+    "apiKey": "b9cf812c334edefd257705d26b1953f92acec096548490529c2fa304c7567022",
+    "tuktukReg": "WP BCD-0034"
+  },
+  {
+    "deviceId": 35,
+    "deviceSerial": "GPS-000035",
+    "apiKey": "87ad0358e612f7eb309bd7d2f47326c751d3c3745cb259eec2b978e9741af7b0",
+    "tuktukReg": "SG CAK-0035"
+  },
+  {
+    "deviceId": 36,
+    "deviceSerial": "GPS-000036",
+    "apiKey": "e0a131523dcbc45ee354062b94744c4f6730053e27a05cb490f2bd4b07fa568c",
+    "tuktukReg": "UV BCF-0036"
+  },
+  {
+    "deviceId": 37,
+    "deviceSerial": "GPS-000037",
+    "apiKey": "225d0c2393bc2f8fe0a9b09aa96561fa20aea4239a241681aff4563522ac0b54",
+    "tuktukReg": "EP CAA-0037"
+  },
+  {
+    "deviceId": 38,
+    "deviceSerial": "GPS-000038",
+    "apiKey": "d3f1561a5c55e88168929c332bd9e01dcdf703fccc91833e9889ae0277298a49",
+    "tuktukReg": "NP CAK-0038"
+  },
+  {
+    "deviceId": 39,
+    "deviceSerial": "GPS-000039",
+    "apiKey": "21a080269a2b3710be7f08e35d8e1bdcfbb708c6c7b566e2b00521f9b2a923c1",
+    "tuktukReg": "WP CAB-0039"
+  },
+  {
+    "deviceId": 40,
+    "deviceSerial": "GPS-000040",
+    "apiKey": "3bbab18e40fdb85752525cd2d135c91f0a261cf99a8e6dc24528bebe0bbe8948",
+    "tuktukReg": "SG BCF-0040"
+  },
+  {
+    "deviceId": 41,
+    "deviceSerial": "GPS-000041",
+    "apiKey": "7323944546e8ff7dda41b26bbb4cbfbf13edcc448e00cccd3e201529f9af5a13",
+    "tuktukReg": "SP CAH-0041"
+  },
+  {
+    "deviceId": 42,
+    "deviceSerial": "GPS-000042",
+    "apiKey": "4b96fed3a8155a208868a93a307ebd1689cb879c2a852fcf0ae3a40f3184acac",
+    "tuktukReg": "SP CAH-0042"
+  },
+  {
+    "deviceId": 43,
+    "deviceSerial": "GPS-000043",
+    "apiKey": "7fc0756838c5b404ab0568aab8609d01ef8688b47443d794830263b937779c35",
+    "tuktukReg": "CP CAJ-0043"
+  },
+  {
+    "deviceId": 44,
+    "deviceSerial": "GPS-000044",
+    "apiKey": "3f3f4671dfecea2ca81339b886e0e6b72336fecc6b00c53b43069a5dfa95a79a",
+    "tuktukReg": "WP CAK-0044"
+  },
+  {
+    "deviceId": 45,
+    "deviceSerial": "GPS-000045",
+    "apiKey": "e73bb5a50c1f2d60d74d51a5c5451b1d63a4ed99cd4b56b87fa73b24e6dab83e",
+    "tuktukReg": "UV BCE-0045"
+  },
+  {
+    "deviceId": 46,
+    "deviceSerial": "GPS-000046",
+    "apiKey": "57da7c8c5cbd14b4d75cbafa858bd20a4b3d77608eaeeb72f3415976ff6d5283",
+    "tuktukReg": "WP CAH-0046"
+  },
+  {
+    "deviceId": 47,
+    "deviceSerial": "GPS-000047",
+    "apiKey": "c619f1a4f9eb8f403c2218b31a95bf127328735f3f32cfa774f3b1d38381736c",
+    "tuktukReg": "NP BCF-0047"
+  },
+  {
+    "deviceId": 48,
+    "deviceSerial": "GPS-000048",
+    "apiKey": "83c80d847c59d475f60138ff947d8abe89557dfdf178f1ba8e5a1021d5a00d87",
+    "tuktukReg": "SG BCD-0048"
+  },
+  {
+    "deviceId": 49,
+    "deviceSerial": "GPS-000049",
+    "apiKey": "87a79da0c963f9166ba0d4e812aa22477a01ecac65747f6ea1631af898183624",
+    "tuktukReg": "NP BCF-0049"
+  },
+  {
+    "deviceId": 50,
+    "deviceSerial": "GPS-000050",
+    "apiKey": "2e49cb19055d60d38c245b8c596ec7c3eed9f7a1ecc03b4a281fc86f3cd48157",
+    "tuktukReg": "UV CAK-0050"
+  },
+  {
+    "deviceId": 51,
+    "deviceSerial": "GPS-000051",
+    "apiKey": "4e2a88856cb3fcb6b0aa01662001869202ecdc9e91495361e71002ae6e49a70e",
+    "tuktukReg": "EP CAK-0051"
+  },
+  {
+    "deviceId": 52,
+    "deviceSerial": "GPS-000052",
+    "apiKey": "a6c2ac0b7a399531545c4dab8b7a95b70956cf55a8caf2bac5e25e996a3c37f0",
+    "tuktukReg": "EP CAJ-0052"
+  },
+  {
+    "deviceId": 53,
+    "deviceSerial": "GPS-000053",
+    "apiKey": "f7a617b75932438c4155e296a04278910c5f74d1fc853b2b53ff6cb0034edcc9",
+    "tuktukReg": "NP BCF-0053"
+  },
+  {
+    "deviceId": 54,
+    "deviceSerial": "GPS-000054",
+    "apiKey": "bfd188996eaefa8eb1f67b892e4378c7f8b8973ce88fcd903ed17496b3e369a0",
+    "tuktukReg": "EP CAB-0054"
+  },
+  {
+    "deviceId": 55,
+    "deviceSerial": "GPS-000055",
+    "apiKey": "2e5241802f5f549e4f2704d9baa441c3f28103bcf0d78056b69d797d3bb0b909",
+    "tuktukReg": "SG BCF-0055"
+  },
+  {
+    "deviceId": 56,
+    "deviceSerial": "GPS-000056",
+    "apiKey": "3625282e5270cf929c032e7151dfb9788e93cfab20a26032357f04dce0c9c52f",
+    "tuktukReg": "NC BCD-0056"
+  },
+  {
+    "deviceId": 57,
+    "deviceSerial": "GPS-000057",
+    "apiKey": "2c0e0a362103e26df8cf139f512376a7ee8549fe5e6a201695ee00a3d45596ae",
+    "tuktukReg": "EP CAA-0057"
+  },
+  {
+    "deviceId": 58,
+    "deviceSerial": "GPS-000058",
+    "apiKey": "b09ffba98852b3c4294ff1b2f653f52123d2f5508af362c43394fa9f21fde3b7",
+    "tuktukReg": "SG CAB-0058"
+  },
+  {
+    "deviceId": 59,
+    "deviceSerial": "GPS-000059",
+    "apiKey": "ffd6c675814a8d2e3ae0e91b81782b7800dfd8d57abd0c9cf9c1b358e9bbb7bf",
+    "tuktukReg": "SP CAB-0059"
+  },
+  {
+    "deviceId": 60,
+    "deviceSerial": "GPS-000060",
+    "apiKey": "dce13e91e9de464feedcaa0fba49a604722021f9a2d112a982ea051a9beeec4e",
+    "tuktukReg": "NW CAB-0060"
+  },
+  {
+    "deviceId": 61,
+    "deviceSerial": "GPS-000061",
+    "apiKey": "d1064b41a05681d858ac591e63faadba829c7d9dd600d7a18cf0c272f3fac569",
+    "tuktukReg": "NP CAB-0061"
+  },
+  {
+    "deviceId": 62,
+    "deviceSerial": "GPS-000062",
+    "apiKey": "313b7efddcd154fdcaa14255c34466b518c4ddcc6ce84e4c093eede8763145ad",
+    "tuktukReg": "NC CAA-0062"
+  },
+  {
+    "deviceId": 63,
+    "deviceSerial": "GPS-000063",
+    "apiKey": "4a008269e1fda12f50950e85ac0bfaee8b75ad83fde6e59cdcdb0ff4de936ef2",
+    "tuktukReg": "CP CAJ-0063"
+  },
+  {
+    "deviceId": 64,
+    "deviceSerial": "GPS-000064",
+    "apiKey": "3634dd16af6aa95b3d02317a093bb87fdffd88871b90b46142f289229bf2512d",
+    "tuktukReg": "SP CAH-0064"
+  },
+  {
+    "deviceId": 65,
+    "deviceSerial": "GPS-000065",
+    "apiKey": "39736a66847fb475937e9ffb2a2a2ad5ccac9e90d8d45693f805769678c0f193",
+    "tuktukReg": "NC CAB-0065"
+  },
+  {
+    "deviceId": 66,
+    "deviceSerial": "GPS-000066",
+    "apiKey": "d1b339c9b269c883eee00146fbf3ab6994abf2d6e04cc1df2fc53a836db67bbd",
+    "tuktukReg": "CP CAH-0066"
+  },
+  {
+    "deviceId": 67,
+    "deviceSerial": "GPS-000067",
+    "apiKey": "6c4293db8b7010697fd861a7b49ffc0c9ca6422dc32ccfed966cc7f515e0f368",
+    "tuktukReg": "CP BCF-0067"
+  },
+  {
+    "deviceId": 68,
+    "deviceSerial": "GPS-000068",
+    "apiKey": "f5fe4af7b2394f93d06488fad4336fbdeb63598f1d905218ebfec7d6436692f2",
+    "tuktukReg": "NP CAJ-0068"
+  },
+  {
+    "deviceId": 69,
+    "deviceSerial": "GPS-000069",
+    "apiKey": "a2767bb0a788e5ee50c7f81a11dcce4d6e071f1f998c0a744c9a95a61f517f64",
+    "tuktukReg": "NP CAB-0069"
+  },
+  {
+    "deviceId": 70,
+    "deviceSerial": "GPS-000070",
+    "apiKey": "cbf473d88af66b6b5999ec3a7609ae329d89f9b77e1df5041b8ce1c39d4b04c9",
+    "tuktukReg": "NW CAA-0070"
+  },
+  {
+    "deviceId": 71,
+    "deviceSerial": "GPS-000071",
+    "apiKey": "b366c5ec8bfc077680d93f338d0cb28e8271290f83bd2f3d22094f73b933a470",
+    "tuktukReg": "SG CAB-0071"
+  },
+  {
+    "deviceId": 72,
+    "deviceSerial": "GPS-000072",
+    "apiKey": "33085530256ed2c3e39ed9847c1628946c05893639ca1a7e9e4d41f6257abe1f",
+    "tuktukReg": "EP CAB-0072"
+  },
+  {
+    "deviceId": 73,
+    "deviceSerial": "GPS-000073",
+    "apiKey": "a702940cbc7baec611dd72539d3a96c33b8de4d78439f794868c773b56784e42",
+    "tuktukReg": "NC BCE-0073"
+  },
+  {
+    "deviceId": 74,
+    "deviceSerial": "GPS-000074",
+    "apiKey": "955eaf5d482652f0d68a9c4062e009b77d3e13a6f2d09f620cb80ca7bc1ca652",
+    "tuktukReg": "SP CAB-0074"
+  },
+  {
+    "deviceId": 75,
+    "deviceSerial": "GPS-000075",
+    "apiKey": "05f33b4dd43e5c5c8e8e4addd6485a544df5300848e2eba89c52498cd2b293ad",
+    "tuktukReg": "SG BCE-0075"
+  },
+  {
+    "deviceId": 76,
+    "deviceSerial": "GPS-000076",
+    "apiKey": "fad967ad74392a31d5054187daa5c3835a0132e786cf7c9c5ac934e1e2f6e49b",
+    "tuktukReg": "NC BCD-0076"
+  },
+  {
+    "deviceId": 77,
+    "deviceSerial": "GPS-000077",
+    "apiKey": "2b3baafbe6d99a7fbd4529c0d07b7b17e4bbf73558b5030e42907630aa9f2d34",
+    "tuktukReg": "NW CAK-0077"
+  },
+  {
+    "deviceId": 78,
+    "deviceSerial": "GPS-000078",
+    "apiKey": "e910a950c90de53fad6f4dbd3575cc04ae2d31e2da97b83701a14447aa27e41d",
+    "tuktukReg": "SP CAB-0078"
+  },
+  {
+    "deviceId": 79,
+    "deviceSerial": "GPS-000079",
+    "apiKey": "2f9b52b609db62ff6726a5d0c7e892b7fc31def85e143441432ab876c57502df",
+    "tuktukReg": "EP CAH-0079"
+  },
+  {
+    "deviceId": 80,
+    "deviceSerial": "GPS-000080",
+    "apiKey": "74af67266d210ef9543d433cf1aa5c43ba680d6528542e573cce7396bbbbaec8",
+    "tuktukReg": "CP CAJ-0080"
+  },
+  {
+    "deviceId": 81,
+    "deviceSerial": "GPS-000081",
+    "apiKey": "a0bbb0f8a2ed3b8bdf3d548a07aa3f3b03bf0ba74d2d7e4d76065b1ca949cc8a",
+    "tuktukReg": "WP BCE-0081"
+  },
+  {
+    "deviceId": 82,
+    "deviceSerial": "GPS-000082",
+    "apiKey": "90f37afc150df89787bfde9fcb1bb0c87db63e0c24c345312833e88d6ec6fdd7",
+    "tuktukReg": "UV BCD-0082"
+  },
+  {
+    "deviceId": 83,
+    "deviceSerial": "GPS-000083",
+    "apiKey": "dff51c2ddb639e8d24b72ceb5a215561176cf53846010bb7ab5442bd58255b48",
+    "tuktukReg": "WP CAA-0083"
+  },
+  {
+    "deviceId": 84,
+    "deviceSerial": "GPS-000084",
+    "apiKey": "7b40e9118273cf1528aa9edf476c44cbc1a17f0c51915bee2be79d5482a15047",
+    "tuktukReg": "EP BCE-0084"
+  },
+  {
+    "deviceId": 85,
+    "deviceSerial": "GPS-000085",
+    "apiKey": "69cc4703fc9d0e34404c0c30cfa17a9052704fb76d44876d81d835542713fec0",
+    "tuktukReg": "SP BCF-0085"
+  },
+  {
+    "deviceId": 86,
+    "deviceSerial": "GPS-000086",
+    "apiKey": "15ce182485a60223a2b4aab000b8de7626a21f76d71895548c47e349e6aab60f",
+    "tuktukReg": "UV CAK-0086"
+  },
+  {
+    "deviceId": 87,
+    "deviceSerial": "GPS-000087",
+    "apiKey": "e62b9775deda92917a02c2c5d220d845245d20a1f32840fdd2b00924954e4caa",
+    "tuktukReg": "WP CAJ-0087"
+  },
+  {
+    "deviceId": 88,
+    "deviceSerial": "GPS-000088",
+    "apiKey": "5809dcfb1ef7f145487acc35fd933995a802d21362b7c40dd7b41abd7d22b19d",
+    "tuktukReg": "WP CAH-0088"
+  },
+  {
+    "deviceId": 89,
+    "deviceSerial": "GPS-000089",
+    "apiKey": "bcad92d82702d05cc3357ff6a6f72e384f932e55e77bf4e9da2f0b2b0b976cb5",
+    "tuktukReg": "EP CAH-0089"
+  },
+  {
+    "deviceId": 90,
+    "deviceSerial": "GPS-000090",
+    "apiKey": "0b0e42a72df91d720e9fe7f4a5623081856f4fa8ad08ed9d9a129581c8a7575a",
+    "tuktukReg": "EP CAA-0090"
+  },
+  {
+    "deviceId": 91,
+    "deviceSerial": "GPS-000091",
+    "apiKey": "f9c0b8d58c43aebfe1a211859b0eeeab9ff894e5a4e69f779667a35e81084a5c",
+    "tuktukReg": "NP CAH-0091"
+  },
+  {
+    "deviceId": 92,
+    "deviceSerial": "GPS-000092",
+    "apiKey": "05e5f8e52e42a88bf86b1d8e4b4727404f59830b9ae3d9499de0426c2fc794ec",
+    "tuktukReg": "CP CAH-0092"
+  },
+  {
+    "deviceId": 93,
+    "deviceSerial": "GPS-000093",
+    "apiKey": "526b1869c98678e63c6f9e73ce724b78425c3ff567bdf651e7d16a2d5d1a57ce",
+    "tuktukReg": "SP CAH-0093"
+  },
+  {
+    "deviceId": 94,
+    "deviceSerial": "GPS-000094",
+    "apiKey": "b0c9c62fd4ab0e4e4b0697febba654fd4572f11723bb21e0a7232940a29e8731",
+    "tuktukReg": "SG CAH-0094"
+  },
+  {
+    "deviceId": 95,
+    "deviceSerial": "GPS-000095",
+    "apiKey": "edb2bcf180d93788531284aa503f00d8a47cca518a23761098a5da1c9316d523",
+    "tuktukReg": "EP CAB-0095"
+  },
+  {
+    "deviceId": 96,
+    "deviceSerial": "GPS-000096",
+    "apiKey": "9acc3a3f07f688e032b20ab9ba8126e9f8947ff79bf1a5a8ff301ac9660c3315",
+    "tuktukReg": "UV CAB-0096"
+  },
+  {
+    "deviceId": 97,
+    "deviceSerial": "GPS-000097",
+    "apiKey": "49e03a23418868809182868398006cf84bb298e53d50dba60597d86447651774",
+    "tuktukReg": "NP BCF-0097"
+  },
+  {
+    "deviceId": 98,
+    "deviceSerial": "GPS-000098",
+    "apiKey": "abf65c1033da4b59ceeb19b4df807c7702167588d449df1d31708b260d50aac0",
+    "tuktukReg": "UV BCE-0098"
+  },
+  {
+    "deviceId": 99,
+    "deviceSerial": "GPS-000099",
+    "apiKey": "3fe1e5a7c808dce5f43d3bffa5cc7d505ea33aae9eccf173a2250b5f688b0551",
+    "tuktukReg": "SP BCF-0099"
+  },
+  {
+    "deviceId": 100,
+    "deviceSerial": "GPS-000100",
+    "apiKey": "1e4510f1c59496d6c1ac2bf20eaef958387e5f65e517e323626030abd5ef9cf1",
+    "tuktukReg": "NW BCE-0100"
+  },
+  {
+    "deviceId": 101,
+    "deviceSerial": "GPS-000101",
+    "apiKey": "9a60323ca83be7fa1595f9295b80d448fd3934fff216182fb4b7cede89b8e844",
+    "tuktukReg": "WP BCE-0101"
+  },
+  {
+    "deviceId": 102,
+    "deviceSerial": "GPS-000102",
+    "apiKey": "7936c0e3a3eae53111a4ddd0350aa7d2f3ab7cbde4b2861b7f12ff75d3dde372",
+    "tuktukReg": "NP BCD-0102"
+  },
+  {
+    "deviceId": 103,
+    "deviceSerial": "GPS-000103",
+    "apiKey": "5ef0aea65b00003a9a79a651d9dc6b2b7439a5bfafd4dbd3598d0600e45880c2",
+    "tuktukReg": "UV CAK-0103"
+  },
+  {
+    "deviceId": 104,
+    "deviceSerial": "GPS-000104",
+    "apiKey": "6f3ddbd8b16476b8b3b37c1bcad89cff79dfb300705e36fe04ad296de7d1512f",
+    "tuktukReg": "EP CAA-0104"
+  },
+  {
+    "deviceId": 105,
+    "deviceSerial": "GPS-000105",
+    "apiKey": "27b5ab8124518faf434b3c918f42f09635a91718ad0488509c02aa8d4e2d7345",
+    "tuktukReg": "NW CAJ-0105"
+  },
+  {
+    "deviceId": 106,
+    "deviceSerial": "GPS-000106",
+    "apiKey": "a9e704bdbab6797ffcadf66029d58b551cc56855f044245cb2069648e3174236",
+    "tuktukReg": "WP CAA-0106"
+  },
+  {
+    "deviceId": 107,
+    "deviceSerial": "GPS-000107",
+    "apiKey": "43d34fd7f49c55bf1bb1e263289b7cee8be36372bdbc50e2dfb39d37069ad2c6",
+    "tuktukReg": "NP BCD-0107"
+  },
+  {
+    "deviceId": 108,
+    "deviceSerial": "GPS-000108",
+    "apiKey": "94eed85471f618f7fd4b12f5f6391b0828411b0f528b2420b5f858c2c0514916",
+    "tuktukReg": "EP CAH-0108"
+  },
+  {
+    "deviceId": 109,
+    "deviceSerial": "GPS-000109",
+    "apiKey": "ac7a89b9e572ee29dd031af90fdf1e46e94052388748bf0e2f1a2204cca58b94",
+    "tuktukReg": "CP BCE-0109"
+  },
+  {
+    "deviceId": 110,
+    "deviceSerial": "GPS-000110",
+    "apiKey": "ca1f916b302d246cd0ee9c276e42e4b42a88f6bbd8fa4b383f99979fe0b51e08",
+    "tuktukReg": "SP CAJ-0110"
+  },
+  {
+    "deviceId": 111,
+    "deviceSerial": "GPS-000111",
+    "apiKey": "8358a468be1243af52fc38c09f81567d3fbe72236f83c98817aa6c2ebf075159",
+    "tuktukReg": "UV BCF-0111"
+  },
+  {
+    "deviceId": 112,
+    "deviceSerial": "GPS-000112",
+    "apiKey": "23ca09abc36cd8084d2cc01ef39939add9adf66fc35819185f31e3b88348c012",
+    "tuktukReg": "SP CAK-0112"
+  },
+  {
+    "deviceId": 113,
+    "deviceSerial": "GPS-000113",
+    "apiKey": "8f2ca69c93b2729b84ee0fa283328459a2cc0cba405cfc9efe0cf490fcf01c1f",
+    "tuktukReg": "NP BCF-0113"
+  },
+  {
+    "deviceId": 114,
+    "deviceSerial": "GPS-000114",
+    "apiKey": "ed5bce076bf6fbbec3d9a7c49d796ad5169deaf545aa9bb0187c1231251be9e2",
+    "tuktukReg": "WP BCE-0114"
+  },
+  {
+    "deviceId": 115,
+    "deviceSerial": "GPS-000115",
+    "apiKey": "f4a39cbfbf161ca95d2b35202f003ab1972db98f82b784f5bfc4d82240b4e9b4",
+    "tuktukReg": "SG CAH-0115"
+  },
+  {
+    "deviceId": 116,
+    "deviceSerial": "GPS-000116",
+    "apiKey": "2e65c4c37fffcfadb59e769ca111dc8b442709e362ff3c3c49048c1fde4b4f15",
+    "tuktukReg": "CP CAA-0116"
+  },
+  {
+    "deviceId": 117,
+    "deviceSerial": "GPS-000117",
+    "apiKey": "58342e992ea689db50e9152a44ff92387107a8ad3ad97469dde6ebfb2537e65a",
+    "tuktukReg": "EP BCE-0117"
+  },
+  {
+    "deviceId": 118,
+    "deviceSerial": "GPS-000118",
+    "apiKey": "e8d1af260aa3508c0ab373f9f89c5f3874abaf95e54bde880708d7eeb805dfe2",
+    "tuktukReg": "NP CAJ-0118"
+  },
+  {
+    "deviceId": 119,
+    "deviceSerial": "GPS-000119",
+    "apiKey": "17069041cf4d0b4358e2091e2d32e0edd601284de743a82f5bace0aa1a68da90",
+    "tuktukReg": "EP BCE-0119"
+  },
+  {
+    "deviceId": 120,
+    "deviceSerial": "GPS-000120",
+    "apiKey": "cf4c79b554ff168a1d69a6bc69bdc6e219c80e78f5613e7fd2dafb67669d464a",
+    "tuktukReg": "SG BCD-0120"
+  },
+  {
+    "deviceId": 121,
+    "deviceSerial": "GPS-000121",
+    "apiKey": "5631013f98b385b9599af01dfaca6d47f1db2fce725eb09c9f375186405a0951",
+    "tuktukReg": "CP CAA-0121"
+  },
+  {
+    "deviceId": 122,
+    "deviceSerial": "GPS-000122",
+    "apiKey": "c6bf99cb2235853b3d48b55a08fa110ab67c1e22f140ab98aa8f8eaa4ff311ff",
+    "tuktukReg": "UV BCF-0122"
+  },
+  {
+    "deviceId": 123,
+    "deviceSerial": "GPS-000123",
+    "apiKey": "db24254b99fe15c34e20e3558cd701568af35879d1a481fe36ec3f563067733c",
+    "tuktukReg": "CP BCD-0123"
+  },
+  {
+    "deviceId": 124,
+    "deviceSerial": "GPS-000124",
+    "apiKey": "b893cb47bed813db32888eea16b6a816725b649e88480705e736eac3bc026f20",
+    "tuktukReg": "NP BCF-0124"
+  },
+  {
+    "deviceId": 125,
+    "deviceSerial": "GPS-000125",
+    "apiKey": "243917886bf4b6634acca92dd03e390128a48281c2dd01cfc97341174097070e",
+    "tuktukReg": "NP CAJ-0125"
+  },
+  {
+    "deviceId": 126,
+    "deviceSerial": "GPS-000126",
+    "apiKey": "386c61a395306d7ea1a99c0338a513caff27ed0a9fc490c50cf1fe406e759d61",
+    "tuktukReg": "SP CAJ-0126"
+  },
+  {
+    "deviceId": 127,
+    "deviceSerial": "GPS-000127",
+    "apiKey": "488c64d041351fc444a2e18587864b2c2e8068ab56d3e0afa932061d33011ae5",
+    "tuktukReg": "NP BCE-0127"
+  },
+  {
+    "deviceId": 128,
+    "deviceSerial": "GPS-000128",
+    "apiKey": "ad0c71b39b8e628139ddd6dca529daa52cd59324dfa8d9ade199e5f1a4bb1f2d",
+    "tuktukReg": "NP CAK-0128"
+  },
+  {
+    "deviceId": 129,
+    "deviceSerial": "GPS-000129",
+    "apiKey": "c6535fb8ba8679f165ac662b6a041528dd431f6e8c4be68b16d06f600a8d5aa1",
+    "tuktukReg": "NW BCE-0129"
+  },
+  {
+    "deviceId": 130,
+    "deviceSerial": "GPS-000130",
+    "apiKey": "cc360438f456b3172e894ccbac8bab74b9e29aa092288da4e20a71052746823b",
+    "tuktukReg": "CP BCF-0130"
+  },
+  {
+    "deviceId": 131,
+    "deviceSerial": "GPS-000131",
+    "apiKey": "c11072f5b2354ed3266fb47e177911b48d2eeb3283478b5117f188bf3a41b9df",
+    "tuktukReg": "NC BCD-0131"
+  },
+  {
+    "deviceId": 132,
+    "deviceSerial": "GPS-000132",
+    "apiKey": "11fdd259c4bd99f6b1629b3cbe7edbb84cd11376e692cac89d209ee4233044fb",
+    "tuktukReg": "SP CAA-0132"
+  },
+  {
+    "deviceId": 133,
+    "deviceSerial": "GPS-000133",
+    "apiKey": "84760a03b5d9556a9f999c565ce51b135b94b09a2ab1620be7ca6a116b46244d",
+    "tuktukReg": "CP CAJ-0133"
+  },
+  {
+    "deviceId": 134,
+    "deviceSerial": "GPS-000134",
+    "apiKey": "9656374448efcaa84d8346abdff6b90cce349d38d50b5ced6d20784d727c15e2",
+    "tuktukReg": "CP CAJ-0134"
+  },
+  {
+    "deviceId": 135,
+    "deviceSerial": "GPS-000135",
+    "apiKey": "44b25ca448943af9fe0b5c6fd51876eca5291cd6b6b1e8b3d1df9be45f05abfd",
+    "tuktukReg": "EP CAB-0135"
+  },
+  {
+    "deviceId": 136,
+    "deviceSerial": "GPS-000136",
+    "apiKey": "415b49b6b87063bb1ab9ee1a70e0c20a55a87e1f3b45fe46c48c95d8bdbf429c",
+    "tuktukReg": "SG CAK-0136"
+  },
+  {
+    "deviceId": 137,
+    "deviceSerial": "GPS-000137",
+    "apiKey": "bc047c4664be0d97aff98fb15e32c817d3a6f1ea85a39b292e422ca589f58fb6",
+    "tuktukReg": "SG CAH-0137"
+  },
+  {
+    "deviceId": 138,
+    "deviceSerial": "GPS-000138",
+    "apiKey": "8124c214d062ea170570be8b142f42a15b39ce99669e0ed905873d9609b9d25a",
+    "tuktukReg": "CP CAB-0138"
+  },
+  {
+    "deviceId": 139,
+    "deviceSerial": "GPS-000139",
+    "apiKey": "04383696010b2ee09abe015af1c9fa1783425a924bfc5c64dac9f2ff28cab031",
+    "tuktukReg": "SP CAA-0139"
+  },
+  {
+    "deviceId": 140,
+    "deviceSerial": "GPS-000140",
+    "apiKey": "0fe8cfd484e715331bb2a8360b762bc0f006b9aaa5ad807790d828df6f1ca576",
+    "tuktukReg": "NC CAJ-0140"
+  },
+  {
+    "deviceId": 141,
+    "deviceSerial": "GPS-000141",
+    "apiKey": "e337dee2e2a7af46bc8fd6934088c7efc9ac47499f6a1bca78bf2f686a26816e",
+    "tuktukReg": "CP CAK-0141"
+  },
+  {
+    "deviceId": 142,
+    "deviceSerial": "GPS-000142",
+    "apiKey": "85258d0fb58d6acdfde3c5e6bb43466aebc180b9bf9807befc2e271e538b5b72",
+    "tuktukReg": "UV BCE-0142"
+  },
+  {
+    "deviceId": 143,
+    "deviceSerial": "GPS-000143",
+    "apiKey": "a13d19e523df89cddd4f20e033eec4124c2d69f57917a5ca8cbfa1c5f7902079",
+    "tuktukReg": "NW CAB-0143"
+  },
+  {
+    "deviceId": 144,
+    "deviceSerial": "GPS-000144",
+    "apiKey": "0bf196bb6a43c2b593643a29539e7dee6bed92d83fba5b22ff825fed0d982fed",
+    "tuktukReg": "CP CAJ-0144"
+  },
+  {
+    "deviceId": 145,
+    "deviceSerial": "GPS-000145",
+    "apiKey": "afd499928ad62f123ab2935401ce13208ba355a1ab56f71659714a4dc90671c0",
+    "tuktukReg": "WP CAJ-0145"
+  },
+  {
+    "deviceId": 146,
+    "deviceSerial": "GPS-000146",
+    "apiKey": "0952b743eb4d30dc91fce5deceaf6c048e4e4a80187d5cd5b021685b91eed8d7",
+    "tuktukReg": "UV CAA-0146"
+  },
+  {
+    "deviceId": 147,
+    "deviceSerial": "GPS-000147",
+    "apiKey": "b6167e9f28bfb61e93534ea637e98be2523d22ffa2b0c08524296e1c9c31d31e",
+    "tuktukReg": "NW BCD-0147"
+  },
+  {
+    "deviceId": 148,
+    "deviceSerial": "GPS-000148",
+    "apiKey": "b89bb39d8d1e7f58603af220b6acac24c5a41bb55e2a51bec680c82264e8c42c",
+    "tuktukReg": "NP CAK-0148"
+  },
+  {
+    "deviceId": 149,
+    "deviceSerial": "GPS-000149",
+    "apiKey": "e888c2226a1d1f8bbcfc3871e56c7928f54767d989efb09dde61a40ef885397a",
+    "tuktukReg": "NP BCE-0149"
+  },
+  {
+    "deviceId": 150,
+    "deviceSerial": "GPS-000150",
+    "apiKey": "c210b3e6aa2cecca25eec20b04c114c97e07b73c5db69c4e3075c03196a5e3d1",
+    "tuktukReg": "SG CAJ-0150"
+  },
+  {
+    "deviceId": 151,
+    "deviceSerial": "GPS-000151",
+    "apiKey": "a7a2955d79c496d39ea4f34d8a83e090bf25674e93814ca2e82244c32f2fa1fb",
+    "tuktukReg": "CP BCE-0151"
+  },
+  {
+    "deviceId": 152,
+    "deviceSerial": "GPS-000152",
+    "apiKey": "27736b8d0540bfb8c3391eb6212022c01f1b2cbd5deaa9baebb55245c533caa0",
+    "tuktukReg": "CP BCE-0152"
+  },
+  {
+    "deviceId": 153,
+    "deviceSerial": "GPS-000153",
+    "apiKey": "4035988af52b7ba46ccb121337160cf131fe6684f6189aae9d3c495da296ba8e",
+    "tuktukReg": "SP CAB-0153"
+  },
+  {
+    "deviceId": 154,
+    "deviceSerial": "GPS-000154",
+    "apiKey": "c984f6b66a549858095bfa167a06ac38a62c24f46a0438413b06ecd862fc8ad1",
+    "tuktukReg": "NP CAK-0154"
+  },
+  {
+    "deviceId": 155,
+    "deviceSerial": "GPS-000155",
+    "apiKey": "c14ff02d4d3e479125fe68f1bb9258db775c899b88ff8bf3c1d3e13aa4542c90",
+    "tuktukReg": "NP CAH-0155"
+  },
+  {
+    "deviceId": 156,
+    "deviceSerial": "GPS-000156",
+    "apiKey": "ba91e33d3ec976f5d696272fc9908a5c3603a521e518cffdb8eeab897c83c55b",
+    "tuktukReg": "CP CAJ-0156"
+  },
+  {
+    "deviceId": 157,
+    "deviceSerial": "GPS-000157",
+    "apiKey": "bef6201609699958848cfa0b5aed4638e3f8321464bed67f3a62e7e2ca435fa0",
+    "tuktukReg": "NP CAH-0157"
+  },
+  {
+    "deviceId": 158,
+    "deviceSerial": "GPS-000158",
+    "apiKey": "32bb4c74407df8a050fdcb7a078b2dd9ac9f6b4dffa0110799c5098c11bd1fe1",
+    "tuktukReg": "CP CAK-0158"
+  },
+  {
+    "deviceId": 159,
+    "deviceSerial": "GPS-000159",
+    "apiKey": "707853e819eb8932ede0fe2c741c72781c6cd200e213b9559ee331598c8a33e9",
+    "tuktukReg": "NC CAK-0159"
+  },
+  {
+    "deviceId": 160,
+    "deviceSerial": "GPS-000160",
+    "apiKey": "b2ade5ab09b5dcb9dbac8b0a7c878e2da2b7ee4ddef564999009d734dbf072a3",
+    "tuktukReg": "UV CAJ-0160"
+  },
+  {
+    "deviceId": 161,
+    "deviceSerial": "GPS-000161",
+    "apiKey": "3687481467e0496f1739bd0cdecabf2bc756590b2afd5ed15eb61ac87d990683",
+    "tuktukReg": "SP CAH-0161"
+  },
+  {
+    "deviceId": 162,
+    "deviceSerial": "GPS-000162",
+    "apiKey": "543e98ec1b7c1d42f198350cf269f57d38085a7d6ece683892829ccfc8519456",
+    "tuktukReg": "CP CAB-0162"
+  },
+  {
+    "deviceId": 163,
+    "deviceSerial": "GPS-000163",
+    "apiKey": "319a578baf4ef05d76b9646a0f73e43320c90114c598616243adfdf7893a831d",
+    "tuktukReg": "CP BCE-0163"
+  },
+  {
+    "deviceId": 164,
+    "deviceSerial": "GPS-000164",
+    "apiKey": "fae2396182890352925fa8eb02622abf341152a53fcf690accbebbdf8c913bfa",
+    "tuktukReg": "NC CAK-0164"
+  },
+  {
+    "deviceId": 165,
+    "deviceSerial": "GPS-000165",
+    "apiKey": "97ed494288225e88a687ad2a0912dd5ffeb40c18a943739bbfbc94632ffafcd6",
+    "tuktukReg": "WP CAK-0165"
+  },
+  {
+    "deviceId": 166,
+    "deviceSerial": "GPS-000166",
+    "apiKey": "f9f9dc8b46abea25580de6d492f00f1696f2941654ec543ddb9991f0e17e7dbf",
+    "tuktukReg": "CP BCD-0166"
+  },
+  {
+    "deviceId": 167,
+    "deviceSerial": "GPS-000167",
+    "apiKey": "eab8fc64dda93bc5dee3887af9d45e64e168c69e150565acb4a7e85f0d02207b",
+    "tuktukReg": "EP CAK-0167"
+  },
+  {
+    "deviceId": 168,
+    "deviceSerial": "GPS-000168",
+    "apiKey": "293d7fdf24945b5376e31478250d1e44757d62a4c40c595b9d4ff3ed59f3e86e",
+    "tuktukReg": "NP CAJ-0168"
+  },
+  {
+    "deviceId": 169,
+    "deviceSerial": "GPS-000169",
+    "apiKey": "7f73fb4e39278c8208911427810863f32e973f9fc465addaa0bb8e975e25ac01",
+    "tuktukReg": "NC CAK-0169"
+  },
+  {
+    "deviceId": 170,
+    "deviceSerial": "GPS-000170",
+    "apiKey": "059ee8662ac774589d1a738fc1dafbdafa4114837fb7c6c9e9e895e597fc31f4",
+    "tuktukReg": "EP CAB-0170"
+  },
+  {
+    "deviceId": 171,
+    "deviceSerial": "GPS-000171",
+    "apiKey": "aef85b1c69d05934da124634e70f9eb178750c9838a183ec96a2a4495750fd7a",
+    "tuktukReg": "UV CAB-0171"
+  },
+  {
+    "deviceId": 172,
+    "deviceSerial": "GPS-000172",
+    "apiKey": "a0602463619b400e346c35b286cd3fa99cad08830bb6d3df656535cae9a8a36a",
+    "tuktukReg": "NP BCD-0172"
+  },
+  {
+    "deviceId": 173,
+    "deviceSerial": "GPS-000173",
+    "apiKey": "427f374204855d6ba9be3510c00789fc103e89e9233fdb2e1e90848cbb991179",
+    "tuktukReg": "SG CAA-0173"
+  },
+  {
+    "deviceId": 174,
+    "deviceSerial": "GPS-000174",
+    "apiKey": "699c84f32c25e1d1b4db65f2d716c4f962331f35556ad370771684d45402aba5",
+    "tuktukReg": "EP CAA-0174"
+  },
+  {
+    "deviceId": 175,
+    "deviceSerial": "GPS-000175",
+    "apiKey": "1659a4d04b8206e20e75f0e3c7e2796dd60a6b800f671e0f2c68279f25d41fb9",
+    "tuktukReg": "CP CAJ-0175"
+  },
+  {
+    "deviceId": 176,
+    "deviceSerial": "GPS-000176",
+    "apiKey": "2d78ab421133b50c2e4ade7968d6452c2461dd2b33d982714438202302113893",
+    "tuktukReg": "WP CAH-0176"
+  },
+  {
+    "deviceId": 177,
+    "deviceSerial": "GPS-000177",
+    "apiKey": "83cb329fbe7c437e4bdb62dc157b437f9bb4be23a69549eff04cb213496d8d0b",
+    "tuktukReg": "EP CAK-0177"
+  },
+  {
+    "deviceId": 178,
+    "deviceSerial": "GPS-000178",
+    "apiKey": "22268c3cac08f7842363d3ba84f9f3989b65c25b6178fef7587c360d1c0ea087",
+    "tuktukReg": "NP CAH-0178"
+  },
+  {
+    "deviceId": 179,
+    "deviceSerial": "GPS-000179",
+    "apiKey": "e3bc257c418003460aaad2b373d41576b9b6301913bda5bf40418b73a0e0eaa4",
+    "tuktukReg": "NC BCF-0179"
+  },
+  {
+    "deviceId": 180,
+    "deviceSerial": "GPS-000180",
+    "apiKey": "55d68591c10513938bfca0f89199efb3eea4e0b9f9bcad1c846dba171a080007",
+    "tuktukReg": "NP CAA-0180"
+  },
+  {
+    "deviceId": 181,
+    "deviceSerial": "GPS-000181",
+    "apiKey": "2f9d19717831a5e7fb716214ae0257d35b4e46b4becc824888e277d45592d76a",
+    "tuktukReg": "EP BCE-0181"
+  },
+  {
+    "deviceId": 182,
+    "deviceSerial": "GPS-000182",
+    "apiKey": "49990e819f432e1e41560f26e915d907c5b0133ec1e21f82ebd19fb760299446",
+    "tuktukReg": "NP BCF-0182"
+  },
+  {
+    "deviceId": 183,
+    "deviceSerial": "GPS-000183",
+    "apiKey": "a5bcca4c6a5f33949438e7eb706b9ef552bf25b378160a3dd251936aece575d2",
+    "tuktukReg": "NP CAH-0183"
+  },
+  {
+    "deviceId": 184,
+    "deviceSerial": "GPS-000184",
+    "apiKey": "a41e321b8ebc46f739fe730f058791f1d5d9b14270e8e2a3a5eb3d95457ae97e",
+    "tuktukReg": "WP CAJ-0184"
+  },
+  {
+    "deviceId": 185,
+    "deviceSerial": "GPS-000185",
+    "apiKey": "48bd55cb6f79a05f26b726da172d6e435dbe0936414c9407d313c0b70a6aee47",
+    "tuktukReg": "SG CAH-0185"
+  },
+  {
+    "deviceId": 186,
+    "deviceSerial": "GPS-000186",
+    "apiKey": "13ee83fb79aaf97c9b92b04f2cf3ace9978afdc79e40d6cc10cb892ac5111663",
+    "tuktukReg": "SP CAH-0186"
+  },
+  {
+    "deviceId": 187,
+    "deviceSerial": "GPS-000187",
+    "apiKey": "b619f66dab162601e6e88f936addc79c569d969f54afa347236ab43b6955ca19",
+    "tuktukReg": "CP CAK-0187"
+  },
+  {
+    "deviceId": 188,
+    "deviceSerial": "GPS-000188",
+    "apiKey": "9e911ffd359200f1ab503ffb7fe86fe11b0e487a1ef0eee02a050eafd3b24c89",
+    "tuktukReg": "SG BCD-0188"
+  },
+  {
+    "deviceId": 189,
+    "deviceSerial": "GPS-000189",
+    "apiKey": "8c2e70ec72ed3bc4596e55dbebc9c5d7116c3630c18a9d5c969ae8cf142a69bb",
+    "tuktukReg": "EP BCD-0189"
+  },
+  {
+    "deviceId": 190,
+    "deviceSerial": "GPS-000190",
+    "apiKey": "5ebaba46f5b2a3ce2b9f3603effdcc9d419ad31a6402d2a7445e2a359635bf28",
+    "tuktukReg": "SP CAH-0190"
+  },
+  {
+    "deviceId": 191,
+    "deviceSerial": "GPS-000191",
+    "apiKey": "da190f15fbb202dcde6b252af1637d81d629d9720c519c2425b1f62151b09b3c",
+    "tuktukReg": "CP CAB-0191"
+  },
+  {
+    "deviceId": 192,
+    "deviceSerial": "GPS-000192",
+    "apiKey": "7a796e4fdb242a7959753e517920052c612fed81d6a5cace22b4eb597c030c14",
+    "tuktukReg": "WP CAJ-0192"
+  },
+  {
+    "deviceId": 193,
+    "deviceSerial": "GPS-000193",
+    "apiKey": "6399e155116d0953d0a76f72bf3bfb21ae07c3cff399cebcab6d570def405785",
+    "tuktukReg": "EP BCD-0193"
+  },
+  {
+    "deviceId": 194,
+    "deviceSerial": "GPS-000194",
+    "apiKey": "f7338aff35ace6b98d873390e04dfdda24be1793b960f94f04b703e88b51e285",
+    "tuktukReg": "EP CAA-0194"
+  },
+  {
+    "deviceId": 195,
+    "deviceSerial": "GPS-000195",
+    "apiKey": "e536100ba918c3416abef6d4bc858178fc935edf12ade972fb7920bfa42d5bc2",
+    "tuktukReg": "SG CAA-0195"
+  },
+  {
+    "deviceId": 196,
+    "deviceSerial": "GPS-000196",
+    "apiKey": "36a0f3a27ec4a5ebf82ede60c2ff4e93847db264341c9a869e2fd96121dbdde4",
+    "tuktukReg": "NW CAB-0196"
+  },
+  {
+    "deviceId": 197,
+    "deviceSerial": "GPS-000197",
+    "apiKey": "0434ae9e88b31e4089691e2419cfc2b39326c93f8e843c77604e6cd3ab0080ee",
+    "tuktukReg": "NC CAJ-0197"
+  },
+  {
+    "deviceId": 198,
+    "deviceSerial": "GPS-000198",
+    "apiKey": "1d153b2d1d5ef0a955fd4b2e6711f49ebecc709abfb61f86cf686c5402e47def",
+    "tuktukReg": "NW BCD-0198"
+  },
+  {
+    "deviceId": 199,
+    "deviceSerial": "GPS-000199",
+    "apiKey": "d42973bb1a411ab14fbf9bd4fcfa8e5b88201be32f3decedd9bb773d3ca7c92b",
+    "tuktukReg": "SP CAA-0199"
+  },
+  {
+    "deviceId": 200,
+    "deviceSerial": "GPS-000200",
+    "apiKey": "ba71114633603bea1a47d43f0bfaf940bdf01ae73b7468bc9ec49119cf161423",
+    "tuktukReg": "CP CAA-0200"
+  }
+]

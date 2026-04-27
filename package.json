@@ -1,0 +1,67 @@
+{
+  "name": "tuktuk-tracking-api",
+  "version": "1.0.0",
+  "description": "Real-Time Three-Wheeler Tracking & Movement Logging System for Sri Lanka Police",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "gateway": "node src/gateway/gateway.js",
+    "lint": "eslint src/ --ext .js",
+    "lint:fix": "eslint src/ --ext .js --fix",
+    "test": "NODE_OPTIONS=--experimental-vm-modules jest --detectOpenHandles",
+    "test:watch": "NODE_OPTIONS=--experimental-vm-modules jest --watch",
+    "test:coverage": "NODE_OPTIONS=--experimental-vm-modules jest --coverage",
+    "db:migrate": "node src/seeders/migrate.js",
+    "db:seed": "node src/seeders/seed.js",
+    "db:reset": "node src/seeders/reset.js",
+    "simulate": "node scripts/simulate-pings.js",
+    "docker:build": "docker build -t tuktuk-api .",
+    "docker:run": "docker run -p 3000:3000 --env-file .env tuktuk-api"
+  },
+  "keywords": [
+    "api",
+    "rest",
+    "tuktuk",
+    "tracking",
+    "police",
+    "srilanka"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "@sentry/node": "^7.99.0",
+    "@sentry/profiling-node": "^1.3.5",
+    "axios": "^1.6.7",
+    "bcryptjs": "^2.4.3",
+    "compression": "^1.7.4",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.1",
+    "express": "^4.18.2",
+    "express-rate-limit": "^7.1.5",
+    "helmet": "^7.1.0",
+    "http-proxy-middleware": "^2.0.6",
+    "joi": "^17.12.1",
+    "jsonwebtoken": "^9.0.2",
+    "morgan": "^1.10.0",
+    "mysql2": "^3.9.1",
+    "rate-limit-redis": "^4.2.0",
+    "redis": "^4.6.13",
+    "sequelize": "^6.35.2",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.0",
+    "uuid": "^9.0.1",
+    "winston": "^3.11.0",
+    "winston-daily-rotate-file": "^4.7.1"
+  },
+  "devDependencies": {
+    "eslint": "^8.56.0",
+    "jest": "^29.7.0",
+    "nodemon": "^3.0.3",
+    "supertest": "^6.3.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
